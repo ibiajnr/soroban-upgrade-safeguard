@@ -3,6 +3,8 @@ import sys
 import subprocess
 import os
 
+import utils.transport
+import utils.session
 def run_cmd(cmd):
     result = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, shell=True)
     return result.returncode, result.stdout.strip(), result.stderr.strip()
